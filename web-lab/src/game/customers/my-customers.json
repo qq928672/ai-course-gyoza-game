@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "精算小資族",
+    "intro": "每一塊錢都要花在刀口上",
+    "budget": 70,
+    "wants": ["招牌鍋貼", "豆漿"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "吃得飽又不傷荷包，讚！",
+      "hated_on_menu": "這道菜我沒興趣，先走。",
+      "not_on_menu": "想吃的沒有，我去別家。",
+      "sold_out": "賣完了？超值午餐沒了。",
+      "too_expensive": "超過預算，CP值不及格。"
+    }
+  },
+  {
+    "name": "存錢追星族",
+    "intro": "省下午餐錢，下班看演唱會",
+    "budget": 60,
+    "wants": ["韭菜鍋貼", "紅茶"],
+    "hates": null,
+    "days": [1, 2, 4],
+    "count": 6,
+    "lines": {
+      "bought": "吃到了，錢也省到了！",
+      "hated_on_menu": "有這道菜的店我不進。",
+      "not_on_menu": "沒我要的，省下來好了。",
+      "sold_out": "賣光了？下次我早點來。",
+      "too_expensive": "這價格會吃掉我的門票錢。"
+    }
+  },
+  {
+    "name": "愛玩遊戲的業務",
+    "intro": "愛嘗鮮，但錢要留給遊戲",
+    "budget": 80,
+    "wants": ["玉米鍋貼", "酸辣湯"],
+    "hates": "韭菜鍋貼",
+    "days": [3, 5],
+    "count": 5,
+    "lines": {
+      "bought": "花得很值得，下次再來！",
+      "hated_on_menu": "韭菜味太重，我改天來。",
+      "not_on_menu": "今天沒想嘗的，先不吃。",
+      "sold_out": "想嘗鮮卻賣完了，可惜。",
+      "too_expensive": "貴了點，我還要課金呢。"
+    }
+  }
+]
