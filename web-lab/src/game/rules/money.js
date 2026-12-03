@@ -7,11 +7,13 @@ import { WASTE_FEE } from '../config.js';
 // 輸入：當天所有菜報廢份數的合計
 // 回傳：清潔費（元）
 export function wasteFee(wasteTotal) {
-  return 0;
+  const { freeUpTo, perUnit, bigThreshold, bigFee } = WASTE_FEE;
+  const unitFee = Math.max(0, wasteTotal - freeUpTo) * perUnit;
+  return wasteTotal > bigThreshold ? unitFee + bigFee : unitFee;
 }
 
 // 輸入：營業收入、備貨成本、宣傳費、廚餘清潔費
 // 回傳：當天淨利（元，不含任務獎金）
 export function dailyProfit({ revenue, stockCost, promoCost, wasteFee }) {
-  return revenue;
+  return revenue - stockCost - promoCost - wasteFee;
 }
